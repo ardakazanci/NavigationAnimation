@@ -19,9 +19,11 @@ Two screens with custom Navigation Compose transitions: the detail screen scales
 - `exitTransition` combines `slideOutOfContainer` with `fadeOut`.
 - The transitions are set on one `composable` destination, so the others keep the `NavHost` defaults.
 
-## Use it
+## Run it
 
-This repository has only the `app` module, without the root Gradle files, so it doesn't build as cloned. Copy the composables from [`MainActivity.kt`](app/src/main/java/com/example/navigationanimation/MainActivity.kt) into a project that uses Navigation Compose.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/example/navigationanimation/MainActivity.kt).
 
 ## License
 
